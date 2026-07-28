@@ -175,11 +175,4 @@ public class CalculatorTests
         Assert.Throws<ArgumentNullException>(() =>
             Calculator.NetPresentValue(0.10m, null!));
     }
-
-    [Fact]
-    public void MonthlyPayment_DeberiaFallarAProposito()
-    {
-        var resultado = Calculator.MonthlyPayment(100_000m, 0.12m, 12);
-        Assert.Equal(999m, resultado);
-    }
 }
