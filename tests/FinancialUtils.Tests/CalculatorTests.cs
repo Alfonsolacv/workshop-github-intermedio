@@ -173,6 +173,6 @@ public class CalculatorTests
     public void NetPresentValue_NullCashFlows_ThrowsArgumentNullException()
     {
         Assert.Throws<ArgumentNullException>(() =>
-            Calculator.NetPresentValue(0.10m, null!));
+            Calculator.NetPresentValue(0.110m, null!)); //0.10m
     }
 }
